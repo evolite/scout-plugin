@@ -1,6 +1,6 @@
 {
   "name": "scout-plugin",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Links from Stash performers and studios to Stash Scout.",
   "url": "https://github.com/evolite/scout-plugin",
   "scripts": {
