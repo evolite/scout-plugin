@@ -2,8 +2,8 @@ id: scout-plugin
 name: Scout-Plugin
 metadata:
   description: Links from Stash performers and studios to Stash Scout
-version: 0.1.2
-date: "2026-12-28 06:59:21"
+version: 0.1.3
+date: "2026-12-28 08:54:48"
 requires: []
 source_repository: https://evolite.github.io/stash-index/index.yml
 files:

@@ -1,6 +1,6 @@
 name: Scout-Plugin
 description: Links from Stash performers and studios to the matching page in Stash Scout.
-version: 0.1.2
+version: 0.1.3
 url: https://github.com/evolite/scout-plugin
 settings:
   scoutUrl:
