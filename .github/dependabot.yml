@@ -12,6 +12,10 @@ updates:
       prefix: ci
   - package-ecosystem: npm
     directory: /
+    ignore:
+      # @rollup/plugin-typescript does not run on TypeScript 7 yet
+      - dependency-name: typescript
+        versions: [">=7"]
     schedule:
       interval: weekly
     groups:
