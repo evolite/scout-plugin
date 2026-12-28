@@ -9,4 +9,3 @@ source_repository: https://surging9143.codeberg.page/index.yml
 files:
 - scout-plugin.yml
 - scout-plugin.js
-- styles.css

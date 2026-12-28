@@ -1,5 +1,4 @@
 import React from "react";
-import "./styles.css";
 
 const PluginApi: any = (window as any).PluginApi ?? (window as any).stash;
 const PLUGIN_ID = "scout-plugin";

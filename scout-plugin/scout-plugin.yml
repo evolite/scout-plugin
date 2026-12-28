@@ -10,5 +10,3 @@ settings:
 ui:
   javascript:
     - scout-plugin.js
-  css:
-    - styles.css

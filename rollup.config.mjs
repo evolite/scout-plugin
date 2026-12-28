@@ -3,7 +3,6 @@ import nodeResolve from "@rollup/plugin-node-resolve";
 import commonjs from "@rollup/plugin-commonjs";
 import terser from "@rollup/plugin-terser";
 import peerDepsExternal from "rollup-plugin-peer-deps-external";
-import postcss from "rollup-plugin-postcss";
 
 // Redirect bundled require() calls to the host libraries Stash already loaded.
 // NEVER bundle React/Bootstrap/etc — version conflicts + bloat.
@@ -35,7 +34,6 @@ export default {
   },
   plugins: [
     peerDepsExternal(),
-    postcss({ extract: "styles.css", minimize: true }),
     nodeResolve(),
     commonjs(),
     typescript({ tsconfig: "./tsconfig.json" }),
